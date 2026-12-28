@@ -6,6 +6,9 @@
 
 # 🦅 Anka Silicon Dynamics: Silikon Temelli Zeka Simülasyonu
 
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 **"Donanımı Beklemiyoruz, Donanım Geldiğinde Üzerinde Koşacak Aklı İnşa Ediyoruz."**
 
 ![Anka Silicon Dynamics Status](https://img.shields.io/badge/Status-Active_Development-success?style=for-the-badge&logo=github) ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python) ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge) ![AI Sovereignty](https://img.shields.io/badge/AI-Sovereignty-red?style=for-the-badge)
